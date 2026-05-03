@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "16735623030",
+    "project_id": "heladeriabd-59f24",
+    "storage_bucket": "heladeriabd-59f24.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:16735623030:android:2015973ea3c68b1da98c57",
+        "android_client_info": {
+          "package_name": "com.example.dailyqueencrud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdqtXoIuo9SfbnXI62R-BySdrfORVQ56c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
